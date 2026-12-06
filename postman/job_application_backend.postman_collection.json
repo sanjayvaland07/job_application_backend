@@ -1,0 +1,212 @@
+{
+  "info": {
+    "_postman_id": "27c71434-a82d-42f2-8e1e-b33c10afe740",
+    "name": "job_application_backend",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60356589",
+    "_collection_link": "https://go.postman.co/collection/60356589-27c71434-a82d-42f2-8e1e-b33c10afe740?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\" : \"user1@gmail.com\",\r\n    \"password\" : \"user1@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://job-application-backend-pqdx.onrender.com/api/auth/register",
+              "protocol": "https",
+              "host": [
+                "job-application-backend-pqdx",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\" : \"user1@gmail.com\",\r\n    \"password\" : \"user1@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://job-application-backend-pqdx.onrender.com/api/auth/login",
+              "protocol": "https",
+              "host": [
+                "job-application-backend-pqdx",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "job_application",
+      "item": [
+        {
+          "name": "find all jobs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\" : \"user@gmail.com\",\r\n    \"password\" : \"user@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://job-application-backend-pqdx.onrender.com/api/jobs",
+              "protocol": "https",
+              "host": [
+                "job-application-backend-pqdx",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "api",
+                "jobs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "create job",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\" : \"software engineer\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://job-application-backend-pqdx.onrender.com/api/jobs",
+              "protocol": "https",
+              "host": [
+                "job-application-backend-pqdx",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "api",
+                "jobs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "job application",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "job_id",
+                  "value": "2a6b3f84-1ad8-4d62-a100-a2750f2f6509",
+                  "type": "text"
+                },
+                {
+                  "key": "resume",
+                  "type": "file",
+                  "src": [
+                    "postman-cloud:///1f1f12ba-ef53-47f0-a31c-0a1491b70a76"
+                  ]
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://job-application-backend-pqdx.onrender.com/api/job-application",
+              "protocol": "https",
+              "host": [
+                "job-application-backend-pqdx",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "api",
+                "job-application"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "find all applications",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\" : \"user1@gmail.com\",\r\n    \"password\" : \"user1@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://job-application-backend-pqdx.onrender.com/api/job-applications",
+              "protocol": "https",
+              "host": [
+                "job-application-backend-pqdx",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "api",
+                "job-applications"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
