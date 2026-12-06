@@ -8,6 +8,12 @@ const registerUser = async (req, res) => {
     try {
         const { email, password } = req.body;
         const hashedPassword = await bcrypt.hash(password, 10);
+
+        const existingUser = await users.findOne({ email });
+        if(existingUser){
+            return res.status(400).json({ message: 'user already exists' });
+        }
+
         const newUser = new users({
             id : uuid.v4(),
             email,
